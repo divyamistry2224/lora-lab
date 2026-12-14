@@ -1,0 +1,1 @@
+{"name":"lora-lab","private":true,"version":"1.0.0","scripts":{"test":"node --test tests/demo.test.cjs","build":"npm test","deploy":"wrangler deploy","check:cloudflare":"wrangler deploy --dry-run"},"devDependencies":{"jsdom":"26.1.0","wrangler":"4.173.1"}}
